@@ -47,7 +47,7 @@ pip install notebook
 jupyter notebook ML_coding_full.ipynb
 ```
 
-**4. Run all the cells in order.** The first cell installs the other packages. A full run takes roughly 30 minutes on a 16-thread machine, mostly cross-validation and grid search.
+**4. Run all the cells in order.** The first cell installs the other packages. A full run takes time depending on computer, mostly cross-validation and grid search.
 
 The charts and results appear in the notebook. The cleaned data is saved to `outputs/`.
 
